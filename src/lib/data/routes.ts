@@ -488,4 +488,370 @@ export const routes: Route[] = [
       },
     ],
   },
+  // ──────────────────────────────── Madrid ────────────────────────────────
+  // «Atractivos & Lugares» del documento "Madrid y su Historia" de la
+  // clienta, en su mismo orden. Fotos: una carpeta por lugar en su Drive. La
+  // portada (horizontal cuando la hay) no se repite en el carrusel, y el
+  // «Tip fotográfico» va como recuadro al final.
+  {
+    id: "parque-del-buen-retiro",
+    slug: "parque-del-buen-retiro",
+    citySlug: "madrid",
+    title: "Parque del Buen Retiro",
+    teaser: "El jardín de un rey que hoy es de todos.",
+    cover: "/images/rutas/parque-del-buen-retiro/atardecer.webp",
+    intro: [
+      "En el siglo XVII, cuando los reyes querían retirarse de los actos protocolarios de la Corte, no existía mejor lugar que este espacio, propiedad del rey Felipe IV, y de allí proviene el nombre de Retiro.",
+      "Declarado Patrimonio de la Humanidad por la UNESCO en 2021, el parque que conocemos y que muchos visitamos con cierta regularidad es el punto ideal para que madrileños y visitantes descansen, caminen o simplemente desconecten de la rutina.",
+      "Este «pulmón verde» cuenta con una importante colección de esculturas y fuentes. El Gran Estanque fue hace algunos siglos el lugar donde se recreaban batallas navales para entretener a los reyes; hoy se pueden dar paseos en bote. El Palacio de Cristal, de hierro y vidrio, es una obra de ingeniería construida en 1887. El Ángel Caído es quizás una de las esculturas más enigmáticas, ya que es una de las pocas en el mundo dedicadas al diablo y, según se dice, se encuentra a 666 metros sobre el nivel del mar. ¿Coincidencia?",
+      "Hoy, el parque es el escenario donde se mezclan el arte, las esculturas, los deportes y las ganas de pasarlo bien; además, es como un estudio fotográfico al aire libre, con puestas de sol impresionantes en algunos de sus puntos.",
+      "Con la impresionante cantidad de casi 20.000 árboles, el parque tiene una importancia que va más allá de ser escenario para los turistas que vienen a visitar la ciudad: es motivo de orgullo histórico para los madrileños y epicentro cultural por sus innumerables eventos anuales, como la famosa Feria del Libro de Madrid.",
+      "Otros puntos que te recomiendo visitar en el parque son la Rosaleda, un espacio lleno de cientos de rosales, con aromas y rinconcitos de toque romántico; la Casita del Pescador, construida por orden del rey Fernando VII como su recinto privado para descansar y pescar; y el Parterre, un jardín de estilo francés con pasillos simétricos donde se puede ver el ciprés calvo (ahuehuete), el árbol más antiguo de todo Madrid, plantado en 1630, o por lo menos eso se dice, ya que no hay una fecha exacta ni se sabe cómo llegó a este lugar en específico.",
+    ],
+    photos: [
+      { src: "/images/rutas/parque-del-buen-retiro/angel-caido.webp", label: "Fuente del Ángel Caído" },
+      { src: "/images/rutas/parque-del-buen-retiro/casita-del-pescador.webp", label: "La Casita del Pescador" },
+      { src: "/images/rutas/parque-del-buen-retiro/ahuehuete.webp", label: "El Ahuehuete" },
+    ],
+    stops: [
+      {
+        title: "Tip fotográfico",
+        paragraphs: [],
+        bullets: [
+          "Si quieres una linda foto, ve al estanque durante la hora dorada y captura el monumento a Alfonso XII usando el agua como espejo.",
+        ],
+      },
+    ],
+  },
+  {
+    id: "catedral-de-la-almudena",
+    slug: "catedral-de-la-almudena",
+    citySlug: "madrid",
+    title: "Catedral de Santa María la Real de la Almudena",
+    teaser: "La catedral que Madrid esperó más de 400 años.",
+    cover: "/images/rutas/catedral-de-la-almudena/la-catedral.webp",
+    intro: [
+      "Al pensar en las grandes catedrales europeas, en Madrid hay una que por fuera parece un palacio, pero que por dentro mezcla lo neogótico con piezas de arte únicas. Es un templo que se hizo esperar, y su historia comienza hacia 1085: tras la reconquista cristiana, los soldados de Alfonso VI buscaban desesperadamente la imagen de la Virgen que los cristianos habían escondido siglos atrás. Según la leyenda, en mitad de la búsqueda se cayó una sección de la muralla, revelando la imagen de la Virgen intacta. Desde entonces es la Virgen de la Almudena, patrona de Madrid.",
+      "El 4 de abril de 1883 el rey Alfonso XII colocó la primera piedra: tras siglos sin una catedral propia y dependiendo religiosamente de Toledo, comenzaba la construcción de la mano del marqués de Cubas. Los trabajos se detuvieron por la Guerra Civil española y se reanudaron en 1944, esta vez de la mano de los arquitectos Fernando Chueca y Carlos Sidro, que se adaptaron a las demandas de los nuevos tiempos, que exigían un cambio en su fachada.",
+      "La catedral se terminó en 1993, 110 años después de colocarse la primera piedra. El papa Juan Pablo II viajó a España para consagrarla: la primera catedral que consagraba fuera de Italia.",
+      "Aunque las cifras no son oficiales, se estima que casi dos millones de turistas la visitan cada año, lo que la convierte en uno de los lugares más visitados de Madrid, junto al Palacio Real, la Gran Vía y el Museo del Prado. Su importancia va más allá de su valor arquitectónico: es el centro espiritual de los madrileños, y cada 9 de noviembre sus alrededores se llenan de miles de personas con ofrendas florales que conectan a la ciudad con sus raíces religiosas más profundas.",
+      "La Catedral sirve de punto de referencia cuando se quiere ver Madrid desde el cielo o en una maqueta: junto con el Palacio Real, es fácilmente reconocible y da un punto de partida a quienes les gustan estas curiosidades.",
+      "Entiendo y respeto las creencias religiosas de cada persona, pero este tipo de edificaciones, con tanta historia, arte y cultura, hacen que valga la pena visitarla… ¡más si es gratis! Te recomiendo dedicarle un par de horas a adentrarte en esta increíble construcción, que combina dos estilos tanto por dentro como por fuera.",
+    ],
+    photos: [
+      { src: "/images/rutas/catedral-de-la-almudena/la-nave.webp", label: "La nave" },
+      { src: "/images/rutas/catedral-de-la-almudena/presbiterio.webp", label: "Presbiterio" },
+      { src: "/images/rutas/catedral-de-la-almudena/cripta.webp", label: "Cripta" },
+    ],
+    stops: [
+      {
+        title: "Tip fotográfico",
+        paragraphs: [],
+        bullets: [
+          "La calle del Factor es un punto alto que sirve como mirador: sube durante la hora dorada y haz todas las tomas que quieras.",
+        ],
+      },
+    ],
+  },
+  {
+    id: "palacio-real-de-madrid",
+    slug: "palacio-real-de-madrid",
+    citySlug: "madrid",
+    title: "Palacio Real de Madrid",
+    teaser: "Más de 3.000 salas en el centro de Madrid.",
+    cover: "/images/rutas/palacio-real-de-madrid/comedor.webp",
+    intro: [
+      "Justo frente a la Catedral de la Almudena se encuentra otro de los imperdibles de Madrid: el Palacio Real. Con visitas guiadas, de pago y gratuitas, es uno de los lugares a los que debes dedicar por lo menos unas 3 horas. En él podrás conocer la historia, la cultura y el legado militar que ha tenido España desde hace siglos.",
+      "La historia del Palacio Real es cuando menos fascinante. Primero te cuento que es más grande que los palacios de Versalles y de Buckingham, con más de 3.400 habitaciones y 135.000 metros cuadrados; de hecho, es casi tan grande como los dos juntos.",
+      "En este lugar estaba la antigua fortaleza de origen árabe, el Real Alcázar, pero todo cambió en la Nochebuena de 1734, cuando un incendio devastador redujo a cenizas toda la historia que guardaban sus paredes. Su historia no terminaría allí: en 1738 comenzó su reconstrucción total, con la orden de que en su estructura no hubiera nada de madera para evitar que volviera a incendiarse.",
+      "El palacio que conocemos y visitamos hoy se terminó en 1764, y fue el mismísimo rey Carlos III quien se encargó de la decoración interior, contratando a artistas de la talla de Sabatini y Tiépolo.",
+      "Dentro verás varias salas, pero te recomiendo dedicar unos minutos extra a admirar tres de ellas. La primera es la Escalera Principal, tallada en mármol hasta conseguir el resultado que vemos hoy; la diseñó Sabatini e impresionó al mismísimo Napoleón Bonaparte.",
+      "El Salón del Trono y el Comedor de Gala son las otras salas en las que quiero que te fijes en los detalles y descubras por ti mismo las curiosidades que guarda cada una.",
+      "El palacio abre sus puertas de forma gratuita de lunes a jueves, de 16:00 a 18:00 (horario de invierno) y de 17:00 a 19:00 (horario de verano), pero te recomiendo llegar una hora antes, porque las filas pueden ser enormes. Para disfrutar de la gratuidad debes ser ciudadano de la Unión Europea o de Iberoamérica y presentar un documento de identidad.",
+    ],
+    photos: [
+      { src: "/images/rutas/palacio-real-de-madrid/fachada.webp", label: "Fachada" },
+      { src: "/images/rutas/palacio-real-de-madrid/escaleras.webp", label: "Escaleras" },
+      { src: "/images/rutas/palacio-real-de-madrid/capilla.webp", label: "Capilla" },
+    ],
+    stops: [
+      {
+        title: "Tip fotográfico",
+        paragraphs: [],
+        bullets: [
+          "Enfócate en los detalles y las terminaciones de las esculturas, las escaleras y el mobiliario.",
+        ],
+      },
+    ],
+  },
+  {
+    id: "galerias-de-las-colecciones-reales",
+    slug: "galerias-de-las-colecciones-reales",
+    citySlug: "madrid",
+    title: "Galerías de las Colecciones Reales",
+    teaser: "Cinco siglos de reyes bajo tierra.",
+    cover: "/images/rutas/galerias-de-las-colecciones-reales/fuente-del-aguila.webp",
+    intro: [
+      "Las Galerías de las Colecciones Reales están al lado de la Catedral de la Almudena y frente al Palacio Real, de modo que estos tres lugares completan el triángulo perfecto que se forma en torno a la Plaza de la Armería. El orden que elijas no importa: los tres son dignos de admiración.",
+      "Las galerías tienen varios subsuelos donde se exponen piezas únicas que pertenecieron a los reyes de España y se fueron acumulando durante los últimos cinco siglos. Primero quiero que sepas que no entras a un edificio común, de esos que se arman con hormigón, no, no, no… Aquí entras en un edificio hecho en la roca misma del acantilado sobre el que se levanta el Palacio Real.",
+      "Su interior es aún más impresionante: obras de calidad exquisita y valor incalculable de Velázquez, Goya, Caravaggio y el Greco, entre muchos otros nombres de fama mundial. Pero eso no es todo: también se pueden apreciar armaduras, carruajes, tapices e instrumentos musicales.",
+      "Entrar en las Galerías de las Colecciones Reales es como asomarse a los escaparates de la monarquía española a través de los siglos: obras en perfectas condiciones e incluso un tramo de muralla árabe hallado durante las excavaciones, uno de los mejor conservados de todo Madrid.",
+    ],
+    photos: [
+      {
+        src: "/images/rutas/galerias-de-las-colecciones-reales/columnas-real-hospital.webp",
+        label: "Columnas de la Iglesia del Real Hospital de la Virgen de Montserrat",
+      },
+      {
+        src: "/images/rutas/galerias-de-las-colecciones-reales/cristo-con-la-cruz.webp",
+        label: "Cristo con la cruz a cuestas, de Michiel Coxcie",
+      },
+      {
+        src: "/images/rutas/galerias-de-las-colecciones-reales/dessert-glorias-de-espana.webp",
+        label: "Dessert de las Glorias de España",
+      },
+    ],
+    stops: [],
+  },
+  {
+    id: "jardin-botanico-de-madrid",
+    slug: "jardin-botanico-de-madrid",
+    citySlug: "madrid",
+    title: "Jardín Botánico de Madrid",
+    teaser: "Un rinconcito tranquilo en el Paseo del Prado.",
+    cover: "/images/rutas/jardin-botanico-de-madrid/jardin-botanico.webp",
+    intro: [
+      "Es un oasis de paz y tranquilidad con una ubicación perfecta en el Paseo del Prado, al lado del imponente Museo del Prado, lo que lo convierte en la mejor parada después de una buena dosis de arte.",
+      "El jardín se fundó en 1755 a las afueras de Madrid, pero en 1781, por orden del rey Carlos III, se trasladó a la ubicación que conocemos hoy, con el fin de crear un complejo dedicado a las ciencias naturales. Los arquitectos responsables fueron Francisco Sabatini y Juan de Villanueva.",
+      "Su importancia va más allá de la belleza de sus flores y de los tulipanes que florecen en primavera: es un archivo de la biodiversidad global, ya que durante los siglos XVIII y XIX las expediciones científicas españolas traían semillas de todos los rincones del planeta.",
+      "Cuenta además con un herbario único, el más grande de España, que muchos viajeros ni siquiera llegan a notar.",
+      "El jardín tiene muchos lugares ideales para la fotografía: el Pabellón de Villanueva, la colección de bonsáis o el festival de los tulipanes, que no es como el de los Países Bajos, pero vale la pena si estás en Madrid en primavera, y la lista puede continuar.",
+      "Abre todos los días y los martes, entre las 10:00 y las 13:00, la entrada es gratuita. Su precio normal es de 4 €.",
+    ],
+    photos: [
+      { src: "/images/rutas/jardin-botanico-de-madrid/bonsais.webp", label: "Colección de bonsáis" },
+      { src: "/images/rutas/jardin-botanico-de-madrid/cactus.webp", label: "Cactus" },
+    ],
+    stops: [],
+  },
+  {
+    id: "anden-0-estacion-de-chamberi",
+    slug: "anden-0-estacion-de-chamberi",
+    citySlug: "madrid",
+    title: "Andén 0: Estación de Chamberí",
+    teaser: "La estación fantasma donde el metro se quedó en 1966.",
+    cover: "/images/rutas/anden-0-estacion-de-chamberi/anden-en-curva.webp",
+    intro: [
+      "No es el típico museo donde se exponen piezas de arte, cuadros o esculturas: aquí verás los restos de lo que un día fue una estación de metro que los madrileños usaban en su día a día.",
+      "La estación se inauguró en 1919, perteneció a la primera línea del Metro de Madrid y la usaron viajeros y residentes durante más de 40 años. Con las obras constantes que ha vivido y sigue viviendo la red, Metro de Madrid tuvo que clausurarla porque no podía ampliarse: al ser una estación en curva, no cabían los nuevos trenes, y la empresa decidió cerrarla en 1966.",
+      "Metro de Madrid ofrece visitas guiadas para personas de cualquier edad. Durante la visita podrás ver los torniquetes de la época, las escaleras, los letreros y llegar hasta el mismísimo andén por el que pasaron cientos de miles de personas hace más de 60 años.",
+      "El recorrido se hace caminando, pero si tomas la actual línea 1 del metro también podrás ver un poco de lo que fue esta antigua estación al pasar entre las estaciones de Iglesia y Bilbao.",
+      "La visita es totalmente gratuita, pero no abre todos los días: solo viernes, sábados y domingos, en horarios muy específicos.",
+    ],
+    photos: [
+      { src: "/images/rutas/anden-0-estacion-de-chamberi/acceso.webp", label: "Acceso" },
+      { src: "/images/rutas/anden-0-estacion-de-chamberi/antiguos-pasillos.webp", label: "Antiguos pasillos" },
+      {
+        src: "/images/rutas/anden-0-estacion-de-chamberi/torniquetes-y-boleteria.webp",
+        label: "Torniquetes y boletería",
+      },
+    ],
+    stops: [],
+  },
+  {
+    id: "museo-arqueologico-nacional",
+    slug: "museo-arqueologico-nacional",
+    citySlug: "madrid",
+    title: "Museo Arqueológico Nacional",
+    teaser: "Ven a conocer la enigmática Dama de Elche.",
+    cover: "/images/rutas/museo-arqueologico-nacional/entrada.webp",
+    intro: [
+      "En el barrio de Salamanca, junto a la Biblioteca Nacional, se encuentra el Museo Arqueológico Nacional (MAN), fundado en 1867 por la reina Isabel II con el objetivo de reunir en un solo lugar las colecciones arqueológicas dispersas por el país. Hoy alberga más de un millón de piezas que recorren la historia de España desde la Prehistoria hasta la Edad Media.",
+      "Su pieza más icónica es la Dama de Elche, un enigmático busto ibérico del siglo IV a. C. hallado en 1897, cuyo significado sigue generando debate entre historiadores. El museo también resguarda tesoros como la Dama de Baza, el Tesoro de Guarrazar y colecciones romanas, visigodas y musulmanas de gran valor.",
+      "Tras una renovación de seis años, reabrió en 2014 con el objetivo declarado de convertirse en uno de los mejores museos arqueológicos de Europa, y se ha consolidado como una parada clave para entender la identidad histórica española, muy valorada tanto por escolares como por turistas internacionales interesados en la historia antigua.",
+      "La visita es gratuita en ciertos horarios y en su interior se permiten las fotos sin flash. Si quieres entender quién pasó por la península antes de que existiera España, este es el lugar.",
+    ],
+    photos: [
+      { src: "/images/rutas/museo-arqueologico-nacional/interiores.webp", label: "Interiores" },
+      { src: "/images/rutas/museo-arqueologico-nacional/exposiciones.webp", label: "Exposiciones" },
+      { src: "/images/rutas/museo-arqueologico-nacional/bustos.webp", label: "Bustos" },
+    ],
+    stops: [],
+  },
+  {
+    id: "parque-de-el-capricho",
+    slug: "parque-de-el-capricho",
+    citySlug: "madrid",
+    title: "Parque de El Capricho",
+    teaser: "El jardín que solo abre los fines de semana.",
+    cover: "/images/rutas/parque-de-el-capricho/templo-de-baco.webp",
+    intro: [
+      "Es uno de esos lugares que los turistas rara vez visitan, porque queda fuera del circuito tradicional de quienes pasan solo 3 días en Madrid. Incluso he hablado con madrileños que no conocen este bellísimo parque, y eso es parte de su encanto: un jardín romántico con laberinto, estanque y templetes, lejos de las multitudes.",
+      "El Capricho, de unas 15 hectáreas, fue una creación impulsada hacia 1784 por la duquesa de Osuna, María Josefa Pimentel, mecenas del arte que tuvo a Goya entre sus protegidos.",
+      "El parque es Bien de Interés Cultural. Está en la Alameda de Osuna, en el distrito de Barajas, cerca del aeropuerto. Dentro te esperan un laberinto de laurel, un estanque con embarcadero, la Plaza de los Emperadores y pequeños templetes como el de Baco. Durante la Guerra Civil se construyó aquí un búnker que fue cuartel general del Ejército Republicano del Centro.",
+      "Es poco conocido entre los turistas extranjeros, pero muy querido por los madrileños que han podido disfrutar de este silencioso parque, que solo se puede visitar los sábados, domingos y algunos festivos. Dentro no se puede comer ni entrar con mascotas.",
+    ],
+    photos: [
+      { src: "/images/rutas/parque-de-el-capricho/puente-de-hierro.webp", label: "Puente de Hierro" },
+      { src: "/images/rutas/parque-de-el-capricho/casa-de-la-vieja.webp", label: "La Casa de la Vieja" },
+      { src: "/images/rutas/parque-de-el-capricho/bunker.webp", label: "Búnker" },
+    ],
+    stops: [
+      {
+        title: "Tip fotográfico",
+        paragraphs: [],
+        bullets: [
+          "Captura el laberinto a primera hora de la mañana: desde las orillas del estanque sale una de las postales más bonitas de todo tu viaje a Madrid.",
+        ],
+      },
+    ],
+  },
+  {
+    id: "templo-de-debod",
+    slug: "templo-de-debod",
+    citySlug: "madrid",
+    title: "Templo de Debod",
+    teaser: "Un pedazo de Egipto donde mejor se ve el atardecer de Madrid.",
+    cover: "/images/rutas/templo-de-debod/patio-exterior.webp",
+    intro: [
+      "Tiene más de 2.000 años y llegó a Madrid piedra por piedra. Y al caer el sol se llena de gente que viene a lo mismo: verlo encenderse.",
+      "Es un templo egipcio del siglo II a. C., dedicado a Amón e Isis, que hoy domina lo que fue el Cuartel de la Montaña. En los años 60, la presa de Asuán amenazaba con dejarlo bajo el agua. España ayudó en la campaña de la UNESCO para salvar los monumentos de Nubia, y Egipto le regaló el templo en 1968 en agradecimiento. Se desmontó y se volvió a montar piedra por piedra entre 1970 y 1972.",
+      "Declarado Bien de Interés Cultural en 2008, es uno de los espacios municipales más visitados de la ciudad y una parada fija para turistas locales, nacionales e internacionales. Las visitas son cortas y gratuitas, pero las entradas son algo difíciles de conseguir sin planificar, por la alta demanda.",
+    ],
+    photos: [
+      { src: "/images/rutas/templo-de-debod/el-templo.webp", label: "El templo" },
+      { src: "/images/rutas/templo-de-debod/interior.webp", label: "Interior del templo" },
+    ],
+    stops: [
+      {
+        title: "Tip fotográfico",
+        paragraphs: [],
+        bullets: [
+          "Espera a que se enciendan las luces del templo justo en la hora dorada y captura la inmensa belleza que aparecerá ante ti. Si puedes, usa el estanque para lograr un reflejo muy poderoso.",
+        ],
+      },
+    ],
+  },
+  {
+    id: "museo-casa-de-la-moneda",
+    slug: "museo-casa-de-la-moneda",
+    citySlug: "madrid",
+    title: "Museo Casa de la Moneda",
+    teaser: "El museo del dinero que no te cobra la entrada.",
+    cover: "/images/rutas/museo-casa-de-la-moneda/tornos-y-maquinas.webp",
+    intro: [
+      "Monedas griegas, ducados de los Reyes Católicos, billetes de todo el mundo y el euro. Todo en un mismo museo, y gratis.",
+      "En el distrito de Salamanca, dentro de la Fábrica Nacional de Moneda y Timbre, se encuentra el Museo Casa de la Moneda, uno de los museos numismáticos más importantes del mundo. Sus orígenes se remontan al siglo XVIII, cuando el grabador Tomás Francisco Prieto reunió una colección educativa de monedas y medallas que, tras su muerte, adquirió el rey Carlos III, dando origen a este museo.",
+      "Sus salas recorren la historia del dinero desde las civilizaciones antiguas hasta hoy, con piezas que van desde monedas romanas y griegas hasta reales de a ocho y las primeras pesetas españolas, además de billetes, sellos y una valiosa biblioteca histórica.",
+      "Su fama creció en todo el mundo gracias a la serie «La casa de papel», que popularizó la FNMT y convirtió el edificio en un destino curioso tanto para los fans de la serie como para los amantes de la historia y la numismática. Entre sus piezas hay un billete chino del siglo XIV hecho con corteza de morera, prueba de lo antiguo que es el dinero en papel.",
+    ],
+    photos: [
+      { src: "/images/rutas/museo-casa-de-la-moneda/casa-del-acunador.webp", label: "Casa del acuñador" },
+      {
+        src: "/images/rutas/museo-casa-de-la-moneda/monedas-fragata-hundida.webp",
+        label: "Monedas recuperadas de una fragata hundida",
+      },
+    ],
+    stops: [],
+  },
+  {
+    id: "trenes-historicos-de-metro-chamartin",
+    slug: "trenes-historicos-de-metro-chamartin",
+    citySlug: "madrid",
+    title: "Trenes Históricos de Metro (Chamartín)",
+    teaser: "Un siglo sobre rieles en una sola estación.",
+    cover: "/images/rutas/trenes-historicos-de-metro-chamartin/los-mas-recientes.webp",
+    intro: [
+      "Dentro de la estación de Chamartín te esperan los vagones en los que viajaban tus abuelos, o los abuelos de cualquier madrileño. Madera, metal y mucha historia.",
+      "La exposición reúne más de 10 coches fabricados entre 1919 y 1965, restaurados con motivo del centenario del Metro de Madrid. Están los modelos Cuatro Caminos (1919), Ventas (1924), Quevedo (1927), Salamanca (1943), Legazpi (1956) y la Serie 1000 (1965). La exposición se inauguró con solo dos coches, pero, tras arduos trabajos de restauración, se fueron sumando los demás hasta llegar a los que se pueden ver hoy.",
+      "La muestra la inauguró el rey Felipe VI para recordar el 17 de octubre de 1919, cuando Alfonso XIII presidió la apertura de la primera línea. En 2025 la visitaron unas 36.000 personas.",
+    ],
+    photos: [
+      { src: "/images/rutas/trenes-historicos-de-metro-chamartin/interior-de-un-vagon.webp", label: "Interior de un vagón" },
+      {
+        src: "/images/rutas/trenes-historicos-de-metro-chamartin/detalles-esteticos.webp",
+        label: "Vagones llenos de detalles",
+      },
+    ],
+    stops: [],
+  },
+  {
+    id: "teatro-real",
+    slug: "teatro-real",
+    citySlug: "madrid",
+    title: "Teatro Real",
+    teaser: "La casa de la ópera frente al Palacio.",
+    cover: "/images/rutas/teatro-real/el-teatro.webp",
+    intro: [
+      "Aunque no vayas a una función, puedes entrar a recorrerlo. La sala principal, con su Palco Real de doble altura, impresiona incluso estando vacía.",
+      "La primera piedra se puso en 1818 y el teatro se inauguró en 1850, en tiempos de Isabel II, con proyecto del arquitecto Antonio López Aguado. Durante 75 años fue uno de los grandes teatros de Europa, hasta que un hundimiento en 1925 lo cerró durante 41 años. Reabrió en 1966 como auditorio y conservatorio, y en 1997 volvió a ser la sede de la ópera. Está entre la Plaza de Oriente y la Plaza de Isabel II, frente al Palacio Real. En 2021 ganó el International Opera Award al mejor teatro de ópera.",
+      "Ofrece visitas guiadas y con audioguía en varios idiomas. En algunas salas está prohibido tomar fotos.",
+    ],
+    photos: [
+      { src: "/images/rutas/teatro-real/hall-principal.webp", label: "Hall principal" },
+      { src: "/images/rutas/teatro-real/salon-de-baile.webp", label: "Salón de baile" },
+      { src: "/images/rutas/teatro-real/salon-vergara.webp", label: "Salón Vergara" },
+    ],
+    stops: [],
+  },
+  {
+    id: "museo-reina-sofia",
+    slug: "museo-reina-sofia",
+    citySlug: "madrid",
+    title: "Museo Reina Sofía",
+    teaser: "Frente a frente con el Guernica.",
+    cover: "/images/rutas/museo-reina-sofia/entrada.webp",
+    intro: [
+      "Hay cuadros que se miran y cuadros que te sacuden. El Guernica de Picasso es de los segundos. Mide casi 8 metros de ancho y no hay foto que lo resuma.",
+      "En pleno Paseo del Prado, el Museo Nacional Centro de Arte Reina Sofía completa el famoso «Triángulo del Arte» madrileño junto al Prado y el Thyssen-Bornemisza. Inaugurado en 1992, ocupa el antiguo Hospital General de Madrid, un edificio del siglo XVIII cuya arquitectura clásica contrasta con las modernas torres de cristal que añadió el arquitecto Jean Nouvel en 2005, símbolo de la mezcla entre patrimonio histórico y arte contemporáneo que define al museo.",
+      "Su obra más emblemática es el Guernica, el mural en el que Picasso denuncia el horror, el dolor y la destrucción que causó el bombardeo de la ciudad vasca durante la Guerra Civil española, y que se ha convertido en un símbolo universal contra la violencia. El museo alberga también obras clave de Dalí, Miró y Julio González, y es una referencia mundial del arte español del siglo XX.",
+      "Es una visita imprescindible tanto para turistas extranjeros como para españoles que buscan comprender la historia reciente del país a través del arte, y un espacio en constante diálogo con la creación contemporánea.",
+    ],
+    photos: [
+      { src: "/images/rutas/museo-reina-sofia/escaleras.webp", label: "Escaleras" },
+      { src: "/images/rutas/museo-reina-sofia/exposiciones.webp", label: "Exposiciones" },
+      { src: "/images/rutas/museo-reina-sofia/pasillos-exteriores.webp", label: "Pasillos exteriores" },
+    ],
+    stops: [],
+  },
+  {
+    id: "museo-de-historia-de-madrid",
+    slug: "museo-de-historia-de-madrid",
+    citySlug: "madrid",
+    title: "Museo de Historia de Madrid",
+    teaser: "La ciudad contada desde dentro, y gratis.",
+    cover: "/images/rutas/museo-de-historia-de-madrid/plano-de-madrid.webp",
+    intro: [
+      "En pleno barrio de Malasaña, en la calle Fuencarral, se encuentra el Museo de Historia de Madrid, alojado en el antiguo Hospicio de San Fernando, un edificio barroco construido entre 1721 y 1726 por Pedro de Ribera. Su impresionante portada, considerada una de las joyas del barroco madrileño, fue restaurada hace poco y sigue impresionando a quienes pasan frente a ella.",
+      "Fundado como Museo Municipal en 1929 y renombrado en 2007, el museo recorre la evolución de Madrid desde que Felipe II la convirtió en capital en 1561 hasta comienzos del siglo XX. Sus más de 60.000 piezas incluyen pinturas, mapas, maquetas, fotografías y objetos cotidianos; entre ellas destacan la «Alegoría de la Villa de Madrid» de Goya y la maqueta de León Gil de Palacio, un modelo del Madrid de 1830 recién restaurado.",
+      "Es una visita ideal para entender cómo se transformó la ciudad a lo largo de los siglos, combinando historia, arte y vida cotidiana en un mismo recorrido.",
+    ],
+    photos: [
+      { src: "/images/rutas/museo-de-historia-de-madrid/fuente-externa.webp", label: "Fuente exterior" },
+      { src: "/images/rutas/museo-de-historia-de-madrid/lienzos.webp", label: "Lienzos" },
+      { src: "/images/rutas/museo-de-historia-de-madrid/munequitos-de-plomo.webp", label: "Muñequitos de plomo" },
+    ],
+    stops: [],
+  },
+  {
+    id: "museo-del-romanticismo",
+    slug: "museo-del-romanticismo",
+    citySlug: "madrid",
+    title: "Museo del Romanticismo",
+    teaser: "Un viaje a la vida burguesa del Madrid del siglo XIX.",
+    cover: "/images/rutas/museo-del-romanticismo/alcoba-femenina.webp",
+    intro: [
+      "En el barrio de Chueca, en un palacete construido en 1776 para el marqués de Matallana, se encuentra el Museo del Romanticismo, uno de los espacios más singulares de Madrid. Lo fundó en 1924 el marqués Benigno de la Vega-Inclán, con el apoyo de intelectuales como José Ortega y Gasset, para recrear la vida cotidiana de la aristocracia y la alta burguesía española del siglo XIX.",
+      "Sus salas conservan miles de piezas originales: mobiliario, pinturas, esculturas, abanicos, alhajas y objetos personales, algunos vinculados al escritor romántico Mariano José de Larra. El recorrido permite imaginar cómo vivían, se vestían y se relacionaban las familias adineradas de la época, en un ambiente que combina historia, arte y estética.",
+      "Es una visita ideal para quienes buscan una experiencia íntima y menos concurrida que los grandes museos madrileños, perfecta para entender cómo el Romanticismo europeo también dejó su huella en España. El museo tiene un jardín y una cafetería de acceso libre, ideales para hacer una pausa tranquila en pleno centro de Madrid.",
+    ],
+    photos: [
+      { src: "/images/rutas/museo-del-romanticismo/antesalon.webp", label: "Sala V. Antesalón" },
+      {
+        src: "/images/rutas/museo-del-romanticismo/literatura-y-teatro.webp",
+        label: "Sala XVIII. Literatura y Teatro",
+      },
+    ],
+    stops: [],
+  },
 ];

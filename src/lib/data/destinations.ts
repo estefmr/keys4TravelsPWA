@@ -17,33 +17,120 @@ export const cities: City[] = [
     countrySlug: "espana",
     countryName: "España",
     heroText:
-      "Madrid, España — la puerta de entrada al viejo mundo, un mundo lleno de historia, sofisticación, lugares increíbles y los mejores hoteles.",
+      "Madrid: donde un puesto de vigilancia árabe se convirtió en la capital de un imperio.",
+    // Texto del documento "Madrid y su Historia" de la clienta. El bloque de
+    // experiencias con nombres de negocios (Ruta de los Mercados, talleres,
+    // flamenco…) NO va en la app: el documento lo marca como solo informativo.
     body: [
-      "Madrid tiene tantos siglos de historia que es imposible resumirla en pocas líneas. Tres días como turista en Madrid no son suficientes: se recomiendan de 7 a 10 noches para vivirla con calma.",
-      'Aplicando el "Turismo Lento" es posible descubrir de verdad la ciudad, sin correr entre puntos, dejando espacio para perderse por sus barrios y disfrutar cada rincón.',
+      "Para quienes cruzan el Atlántico desde América, Madrid es la puerta de entrada perfecta al Viejo Mundo: sofisticada, vibrante y con una oferta hotelera que respira historia en cada esquina. Pero antes de caminar por la icónica Gran Vía, vale la pena descubrir cómo esta ciudad pasó de ser un pequeño fortín fronterizo a conquistar el mundo.",
+    ],
+    sections: [
+      {
+        title: "De fortaleza musulmana a corte real",
+        paragraphs: [
+          "A diferencia de otras capitales europeas de origen romano, Madrid nació en el siglo IX como una atalaya militar árabe. El emir Mohamed I ordenó levantar una fortaleza junto al río para proteger Toledo. La llamó **Mayrit** («tierra de aguas abundantes») por sus ricos acuíferos subterráneos.",
+          "En 1083, el rey Alfonso VI la incorporó a la Corona de Castilla, transformándola en un cruce de caminos y culturas. Su peso político despertó en 1329, cuando Alfonso XI de Castilla convocó aquí las primeras Cortes, impulsando el comercio y transformando la antigua fortaleza en un verdadero palacio real: el desaparecido Real Alcázar.",
+        ],
+      },
+      {
+        title: "1561: el año que lo cambió todo",
+        paragraphs: [
+          "Si hay una fecha que debes marcar en tu mapa es 1561. Felipe II trasladó la Corte desde Toledo a Madrid por su ubicación estratégica en el centro de la península. De la noche a la mañana, una villa de apenas 10.000 habitantes se convirtió en el epicentro del imperio más poderoso del planeta.",
+          "Con la corte llegaron nobles, escribanos y artistas. Entre los siglos XVI y XVII, Madrid se llenó de palacios, conventos majestuosos —como las Descalzas Reales— y callejuelas de capa y espada donde Cervantes y Lope de Vega escribían el Siglo de Oro entre duelos y leyendas que aún susurran la Calle del Codo y la Plaza de la Villa.",
+        ],
+      },
+      {
+        title: "Dormir en 400 años de historia",
+        paragraphs: [
+          "Esa avalancha de viajeros dio origen a la hospitalidad madrileña. A pocos pasos de la Plaza Mayor sigue abierta la **Posada del Peine (1610)**, el hotel más antiguo de España. Debe su nombre a una excentricidad de la época: ofrecer un peine atado con una cuerda en cada habitación para garantizar el aseo de sus huéspedes. Hoy, completamente renovado, es una buena recomendación si buscas dormir literalmente dentro de la historia.",
+        ],
+      },
+      {
+        title: "El secreto para vivir Madrid: Turismo Lento",
+        paragraphs: [
+          "Madrid tienes que vivirla. Tras algún tiempo viviendo aquí, te aseguro que 3 días apenas alcanzan para rozar su superficie, pero si quieres descubrir sus hoteles boutique con alma y perderte sin prisas, necesitas dedicarle entre 5 y 7 noches, así que prepárate para caminar entre sus barrios icónicos como Chueca o La Latina y disfrutar de una cañita en el día o la noche madrileña.",
+        ],
+      },
+      {
+        title: "Escapadas cercanas",
+        paragraphs: [
+          "**1. San Lorenzo de El Escorial: un monasterio que impresiona al mundo**",
+          "A los pies de la sierra, en un pueblo tranquilo, se levanta una mole de granito que fue monasterio, palacio, basílica, biblioteca y panteón de reyes, todo a la vez.",
+          "El Real Monasterio de San Lorenzo de El Escorial lo mandó construir Felipe II entre 1563 y 1584 (siglo XVI), poco después de llevar la corte a Madrid y para conmemorar la victoria de San Quintín. Dentro te esperan la basílica, la biblioteca, los aposentos de Felipe II y el Panteón de los Reyes, donde descansan monarcas españoles. En julio de 2026 se abrió por primera vez al público el Patio de los Evangelistas, tras un año de restauración. Muchos llaman a este gigante la «octava maravilla del mundo».",
+          "El monasterio que Felipe II levantó como símbolo de su poder sigue cumpliendo hoy su función de panteón: es el lugar de entierro de los reyes de España.",
+          "**Tip fotográfico:** sube a los miradores de la carretera hacia la sierra para ver el monasterio completo con el pueblo y la llanura detrás. Ve al atardecer, cuando el granito toma un tono dorado.",
+          "**2. Segovia: un acueducto romano, un alcázar de cuento y un cochinillo al mediodía**",
+          "A poco más de una hora en transporte público desde Madrid se encuentra una de esas localidades que vale la pena escaparse a conocer.",
+          "Segovia es historia, es arquitectura y es, sobre todo, buen cochinillo. Es Ciudad Patrimonio de la Humanidad. Su acueducto romano atraviesa la Plaza del Azoguejo y su tamaño es simplemente impresionante, con historias y leyendas alrededor de su construcción.",
+          "También está el Alcázar de Segovia, que sirvió de inspiración para el castillo de la reina malvada de la película de Disney de 1937, Blancanieves y los siete enanitos. Más allá de ser inspiración para Disney, su construcción data de casi mil años atrás. En marzo de 1862 el castillo sufrió un gravísimo incendio que dañó gran parte de su estructura, techos y estancias, y lo que ves ahora es una reconstrucción del siglo XIX, que no deja de impresionar.",
+          "No te vayas de la ciudad sin probar el cochinillo. Yo almorcé en el restaurante Mesón de Cándido, pero no es la única opción.",
+          "**Tip fotográfico:** para capturar la famosa toma del Alcázar desde abajo deberás ir al valle del Eresma, enmarcando el castillo con los arbustos de los alrededores.",
+          "**3. Toledo: tres culturas y una catedral que te deja sin palabras**",
+          "Toledo se recorre perdiéndose. Sus callejones que suben y bajan y su impresionante Catedral hacen que visitar la capital de la comunidad autónoma de Castilla-La Mancha sea casi un deber en tu paso por Madrid.",
+          "Se ubica a una hora aproximadamente en transporte público desde Madrid y es otra escapada que puedes hacer en un día, aunque yo te pediría que te quedes a dormir una noche para que la disfrutes con calma.",
+          "Su catedral no es como cualquier otra: es la Catedral Primada de España, lo que le da un puesto de honor dentro de España y en el mundo. Con 8 siglos de historia desde el inicio de su construcción, es y ha sido un referente importante del estilo gótico dentro y fuera del país.",
+          "Como dato curioso, en la girola de la Catedral está El Transparente, diseñado en el siglo XVIII para que la luz natural cayera sobre el altar a través de un hueco en la bóveda. Llega a mediodía en primavera u otoño y verás algo impresionante.",
+          "**4. Talavera de la Reina: la ciudad de la cerámica con fama mundial**",
+          "Si en tu país has visto azulejos azules y blancos en iglesias o cocinas, es probable que tengan algo que ver con esta ciudad. En lo personal siento una gran admiración por Talavera, ya que fue la primera ciudad española en la que viví después de haber migrado desde LATAM.",
+          "Talavera de la Reina, en la provincia de Toledo, lleva unos cinco siglos fabricando cerámica. En 2019 la UNESCO inscribió la fabricación artesanal de cerámica de estilo talaverano como Patrimonio Cultural Inmaterial de la Humanidad, en una candidatura conjunta de España y México (Puebla y Tlaxcala).",
+          "Esta ciudad tiene un ritmo de vida mucho más tranquilo, pero no te dejes engañar: también tiene una vida nocturna bastante movida y una propuesta gastronómica excelente.",
+          "En su basílica, Nuestra Señora del Prado, podrás ver los famosos azules propios de la ciudad, que también verás en distintos puntos de Talavera. La iglesia de Santa María la Mayor, la Antigua Central Hidroeléctrica, los Jardines del Prado, el Museo Ruiz de Luna y el Museo Etnográfico son algunos de los lugares de interés que te recomiendo no saltarte.",
+          "**5. Alcalá de Henares: la ciudad donde nació Cervantes**",
+          "Muy cerquita está la ciudad natal de uno de los más grandes poetas, novelistas y dramaturgos de España y del mundo. Si bien gran parte de las visitas a esta ciudad son por Cervantes y todo lo referente a él, no te dejes engañar, pues también hay otras opciones que hacen que merezca un día dentro de tu itinerario por Madrid.",
+          "Puedes caminar por una calle porticada llena de bares y heladerías y, en medio, está la recreación de la casa donde nació el autor del Quijote, que muestra de cerca cómo conviven la historia y la vida diaria en Alcalá.",
+          "Su cercanía, a solo 30 km del centro de Madrid, hace que incorporarla como escapada de un día sea una opción a considerar, en especial si eres un apasionado y admirador de la literatura y de Cervantes.",
+          "**6. Ávila: camina sobre la muralla medieval mejor conservada de España**",
+          "No es lo mismo ver una muralla que caminar sobre ella. En Ávila puedes hacerlo, sí, por el mismo lugar donde los centinelas caminaban para custodiar la ciudad hace unos 900 años.",
+          "La muralla mide más de 2.000 metros y, aunque solo se puede recorrer una gran parte por su adarve (la parte superior), es una sensación distinta: te sientes parte de la historia cuando caminas los casi 1.800 metros que podrás recorrer.",
+          "Lo que se conserva es sobre todo de la segunda mitad del siglo XII, aunque la tradición la sitúa a finales del XI. En 1985 la UNESCO declaró Patrimonio de la Humanidad la ciudad vieja y sus iglesias extramuros. Dentro tienes la catedral-fortaleza y los lugares ligados a Santa Teresa de Jesús.",
+        ],
+      },
+      {
+        title: "Experiencias y desconexión",
+        paragraphs: [
+          "Madrid es una ciudad que tiene mil lugares para visitar y conocer, por lo que repetir un itinerario para todo el mundo sería una pérdida de tiempo, y te lo explico a continuación: para muchos, visitar la capital española durante 3 días estaría perfecto, pero un viajero experimentado o alguien que busca conocer a profundidad una ciudad como Madrid sabe que se le pueden ir de 5 a 7 días fácilmente y aun así le faltaría tiempo.",
+          "Por eso te propongo que trabajemos únicamente en lo que quieras vivir y experimentar tú como viajero. Olvídate de correr de un lugar a otro: son tus vacaciones y recuerda que nadie te está persiguiendo. Como impulsor del Turismo Lento siempre te recomendaré que vayas con calma; además, puedo sugerirte hoteles con encanto, pasión y donde te vas a sentir mejor que en tu casa. De esta manera, tu paso por Madrid será recordado una y mil veces.",
+          "Te invito a que vivas Madrid de una manera diferente. ¿Listo para diseñar un viaje a medida donde cada momento y cada ruta impacten en ti?",
+        ],
+        cta: "Quiero mis experiencias",
+      },
     ],
     attractions: [
-      "Gran Vía",
-      "Palacio Real",
-      "Plaza Mayor",
-      "Monasterio de las Descalzas Reales",
-      "Colegiata de San Isidro",
-      "Barrio de las Letras",
-      "Calle del Codo",
-      "Plaza de la Villa",
+      "Parque del Buen Retiro",
       "Catedral de la Almudena",
-      "Parque El Capricho",
-      "Petit Palace Posada del Peine (el hotel más antiguo de Madrid, desde 1610)",
+      "Palacio Real de Madrid",
+      "Galerías de las Colecciones Reales",
+      "Jardín Botánico de Madrid",
+      "Andén 0: Estación de Chamberí",
+      "Museo Arqueológico Nacional",
+      "Parque de El Capricho",
+      "Templo de Debod",
+      "Museo Casa de la Moneda",
+      "Trenes Históricos de Metro (Chamartín)",
+      "Teatro Real",
+      "Museo Reina Sofía",
+      "Museo de Historia de Madrid",
+      "Museo del Romanticismo",
     ],
-    // Sin fotos aún: España sigue en documentación, así que la carpeta
-    // `public/images/madrid/` está vacía y este destino no está enlazado
-    // desde la navegación. Fotos pendientes (de keys4travels.com):
-    // palacio-de-cibeles, puente-de-toledo, plaza-de-la-villa,
-    // catedral-de-almudena, parque-el-capricho, posada-del-peine.
-    // Al soltarlas en esa carpeta, añade aquí sus rutas .jpg.
-    images: [],
+    // Fotos de la carpeta "Fotos Pag. Inicio" del Drive de la clienta.
+    // La primera es el banner de la ciudad (horizontal, por eso no va la Gran Vía).
+    images: [
+      "/images/madrid/plaza-mayor.webp",
+      "/images/madrid/gran-via.webp",
+      "/images/madrid/museo-del-prado.webp",
+      "/images/madrid/teatro-real.webp",
+      "/images/madrid/puente-de-toledo.webp",
+      "/images/madrid/eurico-y-ataulfo.webp",
+    ],
+    imageLabels: [
+      "Plaza Mayor",
+      "Gran Vía",
+      "Museo del Prado",
+      "Teatro Real",
+      "Puente de Toledo",
+      "Eurico y Ataúlfo, Jardines de Lepanto",
+    ],
     hotelIds: [],
-    comingSoon: true,
   },
   {
     id: "buenos-aires",
@@ -303,12 +390,6 @@ export const countries: Country[] = [
     id: "espana",
     slug: "espana",
     name: "España",
-    // España aún no está lista para publicarse: la asesora/fotógrafa de la
-    // clienta sigue documentando el destino. El contenido de Madrid ya está
-    // completo en `cities` arriba (y su página /destinos/madrid sigue
-    // existiendo) — solo lo dejamos sin enlazar desde la navegación pública.
-    // Cuando el contenido esté listo, basta con volver a poner
-    // citySlugs: ["madrid"] para reactivarlo.
-    citySlugs: [],
+    citySlugs: ["madrid"],
   },
 ];
