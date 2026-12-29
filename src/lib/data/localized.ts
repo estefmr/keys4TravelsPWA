@@ -34,10 +34,21 @@ function localizeCity(city: City, locale: Locale): City {
     body: t.body,
     // Las fotos de cada bloque son las mismas en los dos idiomas.
     sections:
-      t.sections?.map((section, i) => ({
-        ...section,
-        photos: section.photos ?? base.sections?.[i]?.photos,
-      })) ?? base.sections,
+      t.sections?.map(({ photosAfterLabels, ...section }, i) => {
+        const original = base.sections?.[i];
+        return {
+          ...section,
+          photos: section.photos ?? original?.photos,
+          photosAfter:
+            original?.photosAfter &&
+            Object.fromEntries(
+              Object.entries(original.photosAfter).map(([pos, fotos]) => [
+                pos,
+                relabel(fotos, photosAfterLabels?.[Number(pos)]) ?? fotos,
+              ])
+            ),
+        };
+      }) ?? base.sections,
     attractions: t.attractions,
     imageLabels: t.imageLabels ?? base.imageLabels,
   };

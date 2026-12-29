@@ -84,6 +84,39 @@ export const cities: City[] = [
           "La muralla mide más de 2.000 metros y, aunque solo se puede recorrer una gran parte por su adarve (la parte superior), es una sensación distinta: te sientes parte de la historia cuando caminas los casi 1.800 metros que podrás recorrer.",
           "Lo que se conserva es sobre todo de la segunda mitad del siglo XII, aunque la tradición la sitúa a finales del XI. En 1985 la UNESCO declaró Patrimonio de la Humanidad la ciudad vieja y sus iglesias extramuros. Dentro tienes la catedral-fortaleza y los lugares ligados a Santa Teresa de Jesús.",
         ],
+        // Fotos de la carpeta "Escapadas" del Drive de la clienta: cada carrusel va
+        // tras el último párrafo de su escapada. Alcalá y Ávila aún no tienen fotos.
+        photosAfter: {
+          // San Lorenzo de El Escorial
+          4: [
+            { src: "/images/madrid/escapadas/real-monasterio-de-san-lorenzo-de-el-escorial.webp", label: "Real Monasterio de San Lorenzo de El Escorial" },
+            { src: "/images/madrid/escapadas/el-monasterio.webp", label: "El Monasterio" },
+            { src: "/images/madrid/escapadas/la-real-biblioteca.webp", label: "La Real Biblioteca" },
+            { src: "/images/madrid/escapadas/sala-de-las-batallas.webp", label: "Sala de las Batallas" },
+          ],
+          // Segovia
+          10: [
+            { src: "/images/madrid/escapadas/segovia.webp", label: "Segovia" },
+            { src: "/images/madrid/escapadas/el-acueducto.webp", label: "El Acueducto" },
+            { src: "/images/madrid/escapadas/alcazar-de-segovia.webp", label: "Alcázar de Segovia" },
+            { src: "/images/madrid/escapadas/entrada-alcazar-de-segovia.webp", label: "Entrada Alcázar de Segovia" },
+            { src: "/images/madrid/escapadas/organo-del-evangelio-catedral-de-segovia.webp", label: "Órgano del Evangelio, Catedral de Segovia" },
+          ],
+          // Toledo
+          15: [
+            { src: "/images/madrid/escapadas/calles-de-toledo.webp", label: "Calles de Toledo" },
+            { src: "/images/madrid/escapadas/el-transparente.webp", label: "El Transparente" },
+            { src: "/images/madrid/escapadas/el-aguila-de-toledo.webp", label: "El Águila de Toledo" },
+            { src: "/images/madrid/escapadas/toledo-de-noche.webp", label: "Toledo de noche" },
+          ],
+          // Talavera de la Reina
+          20: [
+            { src: "/images/madrid/escapadas/basilica-de-nuestra-senora-del-prado.webp", label: "Basílica de Nuestra Señora del Prado" },
+            { src: "/images/madrid/escapadas/la-colegial-plaza-del-pan.webp", label: "La Colegial, Plaza del Pan" },
+            { src: "/images/madrid/escapadas/antigua-hidroelectrica-de-talavera.webp", label: "Antigua Hidroeléctrica de Talavera" },
+            { src: "/images/madrid/escapadas/virgen-de-guadalupe.webp", label: "Virgen de Guadalupe" },
+          ],
+        },
       },
       {
         title: "Experiencias y desconexión",

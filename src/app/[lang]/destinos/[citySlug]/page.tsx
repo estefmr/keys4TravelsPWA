@@ -1,3 +1,4 @@
+import { Fragment } from "react";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import Link from "next/link";
@@ -96,9 +97,21 @@ export default async function CityDetailPage({
             </h2>
             <div className="mt-2 flex flex-col gap-3">
               {section.paragraphs.map((paragraph, i) => (
-                <p key={i} className="text-sm leading-relaxed text-zinc-600">
-                  <RichText text={paragraph} />
-                </p>
+                <Fragment key={i}>
+                  <p className="text-sm leading-relaxed text-zinc-600">
+                    <RichText text={paragraph} />
+                  </p>
+                  {section.photosAfter?.[i] && (
+                    // `min-w-0`: sin él, la fila de nombres ensancharía la columna.
+                    <div className="mb-4 mt-1 min-w-0">
+                      <PhotoSlider
+                        photos={section.photosAfter[i]}
+                        altPrefix={section.title}
+                        square
+                      />
+                    </div>
+                  )}
+                </Fragment>
               ))}
             </div>
             {section.photos && section.photos.length > 0 && (

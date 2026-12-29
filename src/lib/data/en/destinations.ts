@@ -71,6 +71,17 @@ export const citiesEn: Record<string, CityTranslation> = {
           "The wall is more than 2,000 meters (1.2 miles) long and, although only a large part of its adarve (the walkway on top) can be visited, the feeling is unique: you become part of history as you walk the almost 1,800 meters (1.1 miles) open to visitors.",
           "What survives dates mainly from the second half of the 12th century, although tradition places it in the late 11th. In 1985 UNESCO declared the old city and its churches outside the walls a World Heritage Site. Inside you will find the fortress-cathedral and the places linked to Saint Teresa of Ávila.",
         ],
+        // Solo los carruseles con algún nombre que traducir; el resto sale del español.
+        photosAfterLabels: {
+          10: [
+            "Segovia",
+            "El Acueducto",
+            "Alcázar de Segovia",
+            "Entrance to the Alcázar de Segovia",
+            "Gospel organ, Catedral de Segovia",
+          ],
+          15: ["Streets of Toledo", "El Transparente", "El Águila de Toledo", "Toledo at night"],
+        },
       },
       {
         title: "Experiences and unplugging",

@@ -35,6 +35,12 @@ export type CitySection = {
   paragraphs: string[];
   /** Carrusel de fotos que va al final del bloque. Opcional. */
   photos?: GalleryPhoto[];
+  /**
+   * Carruseles intercalados en el texto. La clave es la posición (desde 0)
+   * del párrafo tras el que va cada uno: si se añaden o quitan párrafos
+   * antes, hay que ajustarla. Vale para los dos idiomas.
+   */
+  photosAfter?: Record<number, GalleryPhoto[]>;
   /** Texto de un botón al final del bloque que lleva al formulario de Contacto. */
   cta?: string;
 };
@@ -107,7 +113,8 @@ export type Route = {
 export type CityTranslation = {
   heroText: string;
   body: string[];
-  sections?: CitySection[];
+  /** `photosAfterLabels`: nombres traducidos de las fotos de `photosAfter`. */
+  sections?: (CitySection & { photosAfterLabels?: Record<number, string[]> })[];
   attractions: string[];
   /** Sigue el orden de `imageLabels`. Si falta, se usan los del español. */
   imageLabels?: string[];
